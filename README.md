@@ -11,10 +11,6 @@ Java 後端工程師作品集，國立政治大學資訊科學系碩士。
 - [即時聊天協作平台](https://github.com/AnakinYen0329/realtime-chat) — WebSocket 即時訊息，已部署上線：https://realtime-chat-yensf.onrender.com/
 - [多租戶 SaaS 任務平台](https://github.com/AnakinYen0329/saas-task-platform) — 多租戶隔離、RBAC、任務看板
 
-## 舊部落格
-
-舊文章保留在本站：[blog.html](https://anakinyen0329.github.io/blog.html) · [archives/](https://anakinyen0329.github.io/archives/)
-
 ## 聯絡
 
 - Email: Matthewyen30909@gmail.com
